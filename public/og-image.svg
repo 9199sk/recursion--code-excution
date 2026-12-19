@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="55%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="pillGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)" />
+  <g opacity="0.16" stroke="#334155" stroke-width="1">
+    <path d="M0 105H1200M0 210H1200M0 315H1200M0 420H1200M0 525H1200" />
+    <path d="M150 0V630M300 0V630M450 0V630M600 0V630M750 0V630M900 0V630M1050 0V630" />
+  </g>
+
+  <!-- Left Content -->
+  <rect x="76" y="78" width="64" height="64" rx="16" fill="url(#pillGrad)" />
+  <path d="M108 94V106M108 106L95 122M108 106L121 122" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" />
+  <circle cx="108" cy="94" r="5" fill="#ffffff" />
+  <circle cx="95" cy="122" r="5" fill="#ffffff" />
+  <circle cx="121" cy="122" r="5" fill="#ffffff" />
+
+  <text x="160" y="122" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="40" font-weight="800">RecursionViz</text>
+  <text x="76" y="218" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="52" font-weight="800">Visualize Recursion</text>
+  <text x="76" y="280" fill="#818cf8" font-family="Inter, system-ui, sans-serif" font-size="52" font-weight="800">Step-by-Step</text>
+
+  <text x="76" y="344" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="24">
+    Synchronized Code Execution, Recursion Tree,
+  </text>
+  <text x="76" y="378" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="24">
+    LIFO Call Stack &amp; Console Output in real time.
+  </text>
+
+  <!-- Language Badges -->
+  <g font-family="JetBrains Mono, monospace" font-size="18" font-weight="700">
+    <rect x="76" y="436" width="88" height="42" rx="10" fill="#1e293b" stroke="#475569" />
+    <text x="120" y="463" fill="#e2e8f0" text-anchor="middle">Java</text>
+
+    <rect x="178" y="436" width="66" height="42" rx="10" fill="#1e293b" stroke="#475569" />
+    <text x="211" y="463" fill="#e2e8f0" text-anchor="middle">C</text>
+
+    <rect x="258" y="436" width="82" height="42" rx="10" fill="#1e293b" stroke="#475569" />
+    <text x="299" y="463" fill="#e2e8f0" text-anchor="middle">C++</text>
+
+    <rect x="354" y="436" width="74" height="42" rx="10" fill="#1e293b" stroke="#475569" />
+    <text x="391" y="463" fill="#e2e8f0" text-anchor="middle">JS</text>
+
+    <rect x="442" y="436" width="110" height="42" rx="10" fill="#1e293b" stroke="#475569" />
+    <text x="497" y="463" fill="#e2e8f0" text-anchor="middle">Python</text>
+  </g>
+
+  <text x="76" y="546" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="18">
+    Enter your own recursive code · Step Forward &amp; Back · Timeline Scrubber
+  </text>
+
+  <!-- Right Tree Motif -->
+  <rect x="720" y="88" width="410" height="454" rx="24" fill="#0f172a" stroke="#334155" stroke-width="2" />
+  <path d="M925 186 C925 232, 830 232, 830 278" stroke="#f59e0b" stroke-width="3" />
+  <path d="M925 186 C925 232, 1020 232, 1020 278" stroke="#818cf8" stroke-width="3" />
+  <path d="M830 318 C830 364, 780 364, 780 410" stroke="#10b981" stroke-width="3" />
+  <path d="M830 318 C830 364, 880 364, 880 410" stroke="#fb7185" stroke-width="3" />
+  <path d="M1020 318 C1020 364, 970 364, 970 410" stroke="#818cf8" stroke-width="3" />
+  <path d="M1020 318 C1020 364, 1070 364, 1070 410" stroke="#475569" stroke-width="2" stroke-dasharray="6 5" />
+
+  <g font-family="JetBrains Mono, monospace" font-size="15" font-weight="700" text-anchor="middle">
+    <rect x="880" y="148" width="90" height="38" rx="19" fill="#451a03" stroke="#f59e0b" stroke-width="2.5" />
+    <text x="925" y="172" fill="#fde68a">fun(3)</text>
+
+    <rect x="785" y="278" width="90" height="38" rx="19" fill="#064e3b" stroke="#10b981" stroke-width="2.5" />
+    <text x="830" y="302" fill="#d1fae5">fun(2)</text>
+
+    <rect x="975" y="278" width="90" height="38" rx="19" fill="#312e81" stroke="#818cf8" stroke-width="2.5" />
+    <text x="1020" y="302" fill="#ffffff">fun(2)</text>
+
+    <rect x="742" y="410" width="76" height="34" rx="17" fill="#4c0519" stroke="#fb7185" stroke-width="2" />
+    <text x="780" y="432" fill="#ffe4e6">fun(1)</text>
+
+    <rect x="842" y="410" width="76" height="34" rx="17" fill="#4c0519" stroke="#fb7185" stroke-width="2" />
+    <text x="880" y="432" fill="#ffe4e6">fun(1)</text>
+
+    <rect x="932" y="410" width="76" height="34" rx="17" fill="#312e81" stroke="#818cf8" stroke-width="2" />
+    <text x="970" y="432" fill="#ffffff">fun(1)</text>
+
+    <rect x="1032" y="410" width="76" height="34" rx="17" fill="#0f172a" stroke="#334155" stroke-width="2" />
+    <text x="1070" y="432" fill="#64748b">fun(1)</text>
+  </g>
+</svg>

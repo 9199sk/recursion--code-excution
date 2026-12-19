@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO Meta Tags -->
+    <title>RecursionViz — Interactive Recursion, Call Stack &amp; Tree Visualizer (Java, Python, C, C++, JS)</title>
+    <meta
+      name="title"
+      content="RecursionViz — Interactive Recursion, Call Stack & Tree Visualizer (Java, Python, C, C++, JS)"
+    />
+    <meta
+      name="description"
+      content="Visualize how recursive code executes step-by-step in real time. Animate the recursion tree, LIFO call stack, line-by-line code execution, and console output in Java, Python, C, C++, and JavaScript—or enter your own recursive code."
+    />
+    <meta
+      name="keywords"
+      content="recursion visualizer, recursion tree visualizer, call stack visualizer, visualize recursion step by step, recursion animation, binary recursion tree, fibonacci recursion tree, java recursion visualizer, python recursion visualizer, c++ recursion visualizer, c recursion visualizer, javascript recursion visualizer, lifo call stack visualizer, dsa visualizer"
+    />
+    <meta name="author" content="RecursionViz" />
+    <meta
+      name="robots"
+      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#020617" />
+    <meta name="color-scheme" content="dark" />
+    __CANONICAL_TAG__
+
+    <!-- Icons & Web App Manifest -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="website" />
+    __OG_URL_TAG__
+    <meta property="og:site_name" content="RecursionViz" />
+    <meta
+      property="og:title"
+      content="RecursionViz — Interactive Recursion, Call Stack & Tree Visualizer"
+    />
+    <meta
+      property="og:description"
+      content="Step-by-step animation of recursive functions: synchronized code highlighting, binary & N-ary recursion trees, LIFO call stack, and console output in Java, C, C++, JS, and Python."
+    />
+    <meta property="og:image" content="__ASSET_BASE__/og-image.svg" />
+    <meta
+      property="og:image:alt"
+      content="RecursionViz interactive recursion tree and call stack visualizer supporting Java, C, C++, JavaScript, and Python"
+    />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="RecursionViz — Interactive Recursion, Call Stack & Tree Visualizer"
+    />
+    <meta
+      name="twitter:description"
+      content="Animate recursion step-by-step in Java, Python, C, C++, and JavaScript with synchronized recursion trees, LIFO call stacks, and timeline scrubbing."
+    />
+    <meta name="twitter:image" content="__ASSET_BASE__/og-image.svg" />
+
+    <!-- Structured Data (JSON-LD) for Rich Search Results -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "RecursionViz",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "description": "Interactive web application that animates recursive code execution step-by-step, synchronizing line-by-line code execution, recursion tree, LIFO call stack, and console output.",
+            "programmingLanguage": ["Java", "C", "C++", "JavaScript", "Python"],
+            "featureList": [
+              "Step-by-step forward and backward recursion animation",
+              "Instant timeline scrubbing across pre-computed execution steps",
+              "Synchronized LIFO call stack and recursion tree visualization",
+              "Custom recursion code editor supporting Java, C, C++, JavaScript, and Python"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How does RecursionViz visualize recursive functions step-by-step?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "RecursionViz pre-computes every execution step—including frame pushes, recursive calls, base cases, prints, and stack pops—so you can step forward, step back, play/pause, or scrub the timeline instantaneously while watching the code, recursion tree, LIFO call stack, and console stay synchronized."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which programming languages are supported in RecursionViz?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "RecursionViz supports Java, C, C++, JavaScript, and Python for both built-in recursion presets and custom user-entered recursive functions."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I enter and visualize my own recursive code?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Click Edit Code in the Code Execution panel to write your own recursive function in Java, C, C++, JavaScript, or Python, set custom input arguments, and watch its recursion tree, call stack, and console output execute step-by-step."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What do the recursion tree node colors represent?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Unvisited nodes are slate, the currently executing node is highlighted indigo, parent nodes waiting on child calls are amber, base-case nodes are rose, and completed nodes are emerald green."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-slate-950 text-slate-100 antialiased selection:bg-indigo-500/30 selection:text-indigo-200">
+    <div id="root"></div>
+    <noscript>
+      <div style="padding:24px;font-family:system-ui,sans-serif;color:#e2e8f0;background:#020617;">
+        <h1>RecursionViz — Interactive Recursion, Call Stack &amp; Tree Visualizer</h1>
+        <p>RecursionViz animates recursive functions step-by-step in Java, C, C++, JavaScript, and Python. Enable JavaScript to run the interactive visualizer.</p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
